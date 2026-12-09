@@ -178,14 +178,6 @@
           "name": "ffmpeg-dektec",
           "default-features": false,
           "features": [
-            "opengl"
-          ],
-          "platform": "!uwp & !(arm64 & windows)"
-        },
-        {
-          "name": "ffmpeg-dektec",
-          "default-features": false,
-          "features": [
             "dav1d"
           ],
           "platform": "!(uwp | (windows & x86 & !static))"
@@ -530,14 +522,6 @@
       "supports": "!uwp",
       "dependencies": [
         "opencl"
-      ]
-    },
-    "opengl": {
-      "description": "OpenGL rendering",
-      "supports": "!uwp",
-      "dependencies": [
-        "opengl",
-        "opengl-registry"
       ]
     },
     "openh264": {
