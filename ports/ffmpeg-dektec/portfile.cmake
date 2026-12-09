@@ -1,9 +1,9 @@
-# DekTec's fork at its release n9.0.2-dektec14.
+# DekTec's fork at its release n9.1-dektec1.
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO dektec-com/ffmpeg-dektec
-    REF n9.0.2-dektec14
-    SHA512 1e91641e8a0c3ff0f76f1a879d8c15492daba05e7c40ec01a873b7535baf1701f4ff37f7c12b538f83a232695f33c844770d8decf46861808118dd2646acf957
+    REF n9.1-dektec1
+    SHA512 aaae9b17a56ee16edcd805781845a88458e6e33576d2e736091396956c59d4d502de238f219b2e994d9d2c636558c0d8eba4c1037eb0235164603b80fedb41cf
     HEAD_REF dektec
     PATCHES
         0003-fix-windowsinclude.patch
