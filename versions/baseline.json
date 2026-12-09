@@ -13,8 +13,8 @@
       "port-version": 0
     },
     "ffmpeg-dektec": {
-      "baseline": "9.0.2",
-      "port-version": 16
+      "baseline": "9.1",
+      "port-version": 0
     },
     "gst-dektec": {
       "baseline": "0.3.1",
