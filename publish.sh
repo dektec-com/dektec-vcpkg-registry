@@ -161,6 +161,10 @@ if [ "$Old" = "$Version" ] && [ -z "$PortVersion" ]; then
 fi
 
 sed -i "s|^\( *\"version\": *\"\)[^\"]*\(\".*\)$|\1$Version\2|" "$Manifest"
+if [ "$Old" != "$Version" ] && [ -z "$PortVersion" ]; then
+    # A new version starts without a port version; x-add-version refuses one.
+    sed -i '/^ *"port-version": *[0-9]*,\r\?$/d' "$Manifest"
+fi
 if [ -n "$PortVersion" ]; then
     if grep -q '"port-version"' "$Manifest"; then
         sed -i "s|^\( *\"port-version\": *\)[0-9]*\(.*\)$|\1$PortVersion\2|" "$Manifest"
