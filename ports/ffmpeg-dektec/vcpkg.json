@@ -12,7 +12,7 @@
   "dependencies": [
     {
       "name": "cdtapi",
-      "version>=": "6.15.0"
+      "version>=": "6.15.1"
     },
     {
       "name": "ffmpeg-bin2c",
